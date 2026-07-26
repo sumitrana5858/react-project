@@ -4,8 +4,8 @@ import Hero from "./Hero";
 function App() {
   return (
     <div>
-      <Navbar />
-      <Hero />
+    <>hello</>
+    <>kase ho bhai </>
     </div>
   );
 }
